@@ -33,7 +33,7 @@ const productsData: Product[] = [
   {
     id: 4,
     name: 'Skinshina Retinol & Moisture Cream',
-    price: 179.99,
+    price: 17999,
     image: '/images/WhatsApp Image 2026-01-28 at 13.51.30 (3).jpeg',
   },
   {
